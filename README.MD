@@ -1,4 +1,4 @@
-# GPT-2 From Scratch
+# GPT-2 reproducation
 
 A clean PyTorch reproduction of GPT-2 (124 M parameters) trained on FineWeb-Edu.
 Includes Flash Attention, float16 mixed precision, gradient accumulation, DDP,
